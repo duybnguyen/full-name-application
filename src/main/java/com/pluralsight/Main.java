@@ -29,6 +29,7 @@ public class Main {
         if (!suffix.isEmpty()) {
             fullName += ", " + suffix;
         }
+
         System.out.println("\nFull name: " + fullName);
     }
 }
